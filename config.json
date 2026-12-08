@@ -18,13 +18,13 @@
       "analytics": {
         "base-currency-code": "USD",
         "environment": "Production",
-        "store-id": 1,
-        "store-name": "Main Website Store",
+        "store-id": 3,
+        "store-name": "Bodea Store",
         "store-url": "https://main--my-commerce-demo--skukla.aem.live/",
-        "store-view-id": 1,
-        "store-view-name": "Default Store View",
-        "website-id": 1,
-        "website-name": "Main Website"
+        "store-view-id": 3,
+        "store-view-name": "Bodea US",
+        "website-id": 3,
+        "website-name": "Bodea Website"
       },
       "commerce-b2b-enabled": true,
       "commerce-companies-enabled": true
